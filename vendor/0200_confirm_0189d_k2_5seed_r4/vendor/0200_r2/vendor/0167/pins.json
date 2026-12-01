@@ -1,0 +1,349 @@
+{
+ "exp": "0167_fb_p1p4_r1",
+ "written": "2026-10-30 Asia/Shanghai (UTC+8), rnd (box build; not launched)",
+ "authority": "Hongi OK 2026-10-30 12:31 via Research Head (Discussion): P1+P4 on F-B, separate from 0168 site-probe",
+ "design": {
+  "file": "DESIGN_0167_FB_P1P4_2026-10-30.rnd.md",
+  "md5": "94c860f373b37313c56954503f5d6cce",
+  "addendum_A1_file": "DESIGN_0167_ADDENDUM_A1_DEVICE_2026-10-30.rnd.md",
+  "addendum_A1_md5": "31e21b7f5561e32f49728a56e543c1ba"
+ },
+ "pins": {
+  "split_md5": "f3e59ce870f1340759bc3ec675f27c40",
+  "demo_md5": "0a1e37f5d2b59cdc9325e637638df716",
+  "score_pool_md5": "6776db45399664729c1dd06cf77b4568",
+  "lotus_metric_md5": "92de55dcc4ece51e7b8b64e07dea44c1",
+  "ci_eval_md5": "6468699f321adbff3908b2301317e6f7",
+  "a1_oof_md5": "9e55fbd766f48fa7cd8a173386e03c95",
+  "blend_md5": "0e37828edc233d010bdd56a252eda54e",
+  "manifest_md5": "ed2d123e2d7caca429824ef8c8f6356b",
+  "emb_md5": {
+   "I0006": {
+    "weak_a0.1/seed56": "47807de7b85acd02ee2e7af7a29f75a3",
+    "weak_a0.1/seed57": "627be18526312a9b8d0bf367210a108f",
+    "weak_a0.1/seed58": "6f25b90ec933f526e9d08ee1b961523a",
+    "weak_a0.3/seed56": "fed483d04c934dca9890af74251fb0a2",
+    "weak_a0.3/seed57": "e5b384b8f870e12da323a5caf53e4218",
+    "weak_a0.3/seed58": "99db63864ea91e0e494295b1d7d2bb20",
+    "weak_a1.0/seed56": "5285a339803bd6947a1d269cdbda929e",
+    "weak_a1.0/seed57": "8f0359de548b9d93e1214d7269685538",
+    "weak_a1.0/seed58": "d93e64975565920160cdf748a6be11a0",
+    "strong_a0.1/seed56": "33310e82f96f3568a8cb442f7dd2235f",
+    "strong_a0.1/seed57": "46d08fb4109c63450c86a5083d6b2a4b",
+    "strong_a0.1/seed58": "bf895a1e05904e0326b3ccae9f736472",
+    "strong_a0.3/seed56": "23268f09ba138959aa2012aee161c2af",
+    "strong_a0.3/seed57": "bb867c97ed850c80b28d2c8905204a84",
+    "strong_a0.3/seed58": "9a10e3a62602693c0d267e5e89dc45af",
+    "strong_a1.0/seed56": "6e323efdfd20fce1106cd8f99f3852b2",
+    "strong_a1.0/seed57": "7f8d8f9484d500ea974b70b72ce46679",
+    "strong_a1.0/seed58": "c8b6a48e49b4dd2da675470a20ff4da2"
+   },
+   "I0002": {
+    "weak_a0.1/seed56": "c15117f7b9968a3dae95c26da33e4f01",
+    "weak_a0.1/seed57": "e8ba2af0f4f23ec02c3e75e9e53f6abb",
+    "weak_a0.1/seed58": "6ea05e3085dca6a5fb5970c9f94a99e9",
+    "weak_a0.3/seed56": "2634c73db2b60d34853816c906a459af",
+    "weak_a0.3/seed57": "0c9f225146770a905539cf62f8e2133f",
+    "weak_a0.3/seed58": "380c2a78126b8a198d6d6c186c8708bb",
+    "weak_a1.0/seed56": "4c3490ddeba5dbf9be8a302e6b9872d0",
+    "weak_a1.0/seed57": "fbf0b10c188c68c6b79a500d5670f9e7",
+    "weak_a1.0/seed58": "b13233e2d710fa11bdb1fec85e0c0d05",
+    "strong_a0.1/seed56": "d74219d64fccf0d83e02b00bc872d6d6",
+    "strong_a0.1/seed57": "039c318ef031a2773463440ac1aaf694",
+    "strong_a0.1/seed58": "27bfe39893558c0b6b5584905014407d",
+    "strong_a0.3/seed56": "3df7700de46336d702a4dd5d994cdb21",
+    "strong_a0.3/seed57": "cd15f99615b2b4f341477d93f01b2db0",
+    "strong_a0.3/seed58": "a936b485386475bc38c0d8961223e249",
+    "strong_a1.0/seed56": "e9cd6865a4e06110220e9dc961756ba6",
+    "strong_a1.0/seed57": "5d14508d5e4eeb4e93b5ffe3f43a71a1",
+    "strong_a1.0/seed58": "27d810620eb950088989e2a0e8090e3c"
+   },
+   "S0001": {
+    "weak_a0.1/seed56": "c064ccca9f0782bc523c4ed42af0e175",
+    "weak_a0.1/seed57": "20b9654f7393dabd23cddbbb22e077fb",
+    "weak_a0.1/seed58": "aa67ab6efaa116eccb5cd97f9f409b78",
+    "weak_a0.3/seed56": "8aff11f7d9f425e598eba2227b0237d3",
+    "weak_a0.3/seed57": "eeddf31b8c055ded1555a843ecd6197e",
+    "weak_a0.3/seed58": "d1561f25630ef8edfe69d5c1e9f9af5e",
+    "weak_a1.0/seed56": "ea43d56437be80a985ebb939d73f57c2",
+    "weak_a1.0/seed57": "7efaeee661bf040e30218ac044aca970",
+    "weak_a1.0/seed58": "f521aa381352e5c710c887a653ee9e0d",
+    "strong_a0.1/seed56": "c17d4b2492396c4bec69da20552fed34",
+    "strong_a0.1/seed57": "6d5d69606d487190e29a74bccedd3729",
+    "strong_a0.1/seed58": "506ad226a4750278bb96ba1efab6fdd0",
+    "strong_a0.3/seed56": "87bb9a59687602ee6fb9ae5461dc8d63",
+    "strong_a0.3/seed57": "29a3ede71284cb8feb6209a14a8861e8",
+    "strong_a0.3/seed58": "9c3734c4c89d5b5fc6cae615106133a9",
+    "strong_a1.0/seed56": "6c0eaa9bd9c5737020345af37c0773ee",
+    "strong_a1.0/seed57": "c645ba40f740bf55c71c0bd137e2233b",
+    "strong_a1.0/seed58": "1139e1431ce59b9889fe982d83192bf1"
+   }
+  },
+  "expect_test": {
+   "S0001": 815,
+   "I0006": 189,
+   "I0002": 47
+  },
+  "expect_pos": {
+   "S0001": 53,
+   "I0006": 20,
+   "I0002": 7
+  },
+  "expect_val": {
+   "S0001": 23,
+   "I0006": 86,
+   "I0002": 100
+  },
+  "expect_usable": {
+   "I0002": 47,
+   "I0006": 186,
+   "S0001": 812
+  },
+  "fb_nan_count": 6,
+  "fb0150": {
+   "ssm": 0.776075151363835,
+   "I0006": 0.7413394919168591,
+   "I0002": 0.8108108108108109,
+   "S0001": 0.5297073933437569
+  },
+  "encs": [
+   "weak_a0.1",
+   "weak_a0.3",
+   "weak_a1.0",
+   "strong_a0.1",
+   "strong_a0.3",
+   "strong_a1.0"
+  ],
+  "seeds": [
+   56,
+   57,
+   58
+  ],
+  "torch_version": "2.0.1+cu117"
+ },
+ "ckpt_md5_from_0160_embed_lineage_only": {
+  "I0006": {
+   "weak_a0.1/seed56": "9e279f73cfe131a343384f359e014523",
+   "weak_a0.1/seed57": "f78b18988d7d3f52ef6d15f2850f7954",
+   "weak_a0.1/seed58": "b1d946284aa76a8be26f86855f4e9a64",
+   "weak_a0.3/seed56": "7a129f185813a4f0dfac0b0bbba8d1aa",
+   "weak_a0.3/seed57": "3bbe71e81f651e1d69533a8653b36a4a",
+   "weak_a0.3/seed58": "0595a555ecbb89b5b13d6e1879f71cd8",
+   "weak_a1.0/seed56": "c086aa12c4fda08597c027e99e9c28d9",
+   "weak_a1.0/seed57": "2fc13d7bf7af0ae06cdc3c9cbb3672ce",
+   "weak_a1.0/seed58": "262f24f6331cf8b51ea7aa3fb771c2a5",
+   "strong_a0.1/seed56": "10424df5783f04aa470a099b0c9b2d0f",
+   "strong_a0.1/seed57": "cbd770704b0596718d5cd86c3591a202",
+   "strong_a0.1/seed58": "3e7f6b496b5364e19696122b8ea575d9",
+   "strong_a0.3/seed56": "2a1c027726aca2a8e394fca7a795120c",
+   "strong_a0.3/seed57": "33d611c96ae5cf7bff8c3eb7c160c0ce",
+   "strong_a0.3/seed58": "63539cd15e04e9b8baa393e414d5b7fd",
+   "strong_a1.0/seed56": "a74bf26ef6c14647b5f86f3bc626cf10",
+   "strong_a1.0/seed57": "c6d892b89d8f8750819dc1910e2ddb35",
+   "strong_a1.0/seed58": "dd3e089b41c69a77bfa302976c2306d2"
+  },
+  "I0002": {
+   "weak_a0.1/seed56": "983308042920e20ab60980ce4b969fc7",
+   "weak_a0.1/seed57": "bc1083349646b5d6ec0d368c0cfa8877",
+   "weak_a0.1/seed58": "82a795b3614f1ea9f97383ea1e75a300",
+   "weak_a0.3/seed56": "3b87900e75ee64178233e842082aaa33",
+   "weak_a0.3/seed57": "c9005f1515418b6ec3c42767883e22fe",
+   "weak_a0.3/seed58": "c203b307e79a50bb84015c4521c6bc83",
+   "weak_a1.0/seed56": "2099aa9cf8b1041199e92ad51293cff5",
+   "weak_a1.0/seed57": "370198db0cc804c38d6284e006968259",
+   "weak_a1.0/seed58": "b9f3f6536f549f537d03c9b8f47cd101",
+   "strong_a0.1/seed56": "7c00e948af9ccfb1cb2cdd2bbd17b81a",
+   "strong_a0.1/seed57": "c8097a9b28f0a5e55a8a9d3f1a0dde17",
+   "strong_a0.1/seed58": "dafb24c6aa13537a5e042f1688214355",
+   "strong_a0.3/seed56": "98e3ef47d88ba1e04a67000a4b97c1b7",
+   "strong_a0.3/seed57": "15bb02a637a56b48b7557b61ee2d1478",
+   "strong_a0.3/seed58": "685dbec4d4628006e22b1abe2fffed28",
+   "strong_a1.0/seed56": "066c965028ae55288027ce85afd5746c",
+   "strong_a1.0/seed57": "f4c43a8933d6fa74fc20da3f43252f85",
+   "strong_a1.0/seed58": "1f4b8e3b8864864ba22a140f546625f7"
+  },
+  "S0001": {
+   "weak_a0.1/seed56": "bec3c0bb5ca96d755df28eaa6b1dc0a0",
+   "weak_a0.1/seed57": "1ae3f3e8838278ba33a8f2a5140731ce",
+   "weak_a0.1/seed58": "3cfb5d156e9c4460aed2007b3a468490",
+   "weak_a0.3/seed56": "2987eb55a7139cc9b8a59849185a5788",
+   "weak_a0.3/seed57": "ee309cc8632c82e70dc6f155c804022b",
+   "weak_a0.3/seed58": "f093c788cad436dcbb4db9832acaab33",
+   "weak_a1.0/seed56": "8d663503b6a919d412cb625392115986",
+   "weak_a1.0/seed57": "49de49a38e2c1e2dc944e8e54f5529b9",
+   "weak_a1.0/seed58": "47f58939e4c034c63fde78634ff40ef1",
+   "strong_a0.1/seed56": "1b2116d1ebb2c4a5fe60827d8c68a124",
+   "strong_a0.1/seed57": "be88c2b8f7086aa5f795998a500d1916",
+   "strong_a0.1/seed58": "46dcff91303d223b6ab7ac6e92d881c2",
+   "strong_a0.3/seed56": "5166733c11c3220151925ec7b563b9f3",
+   "strong_a0.3/seed57": "1ee2d1ff4be29d17d1a2d187d22723c6",
+   "strong_a0.3/seed58": "5351b2b26f824bf015f61a0693bee267",
+   "strong_a1.0/seed56": "8cf3720735387a097eb40a142133fc8d",
+   "strong_a1.0/seed57": "9cb6fa3b9229a0c74b267d6f514e3c0e",
+   "strong_a1.0/seed58": "087262c839b12df1b84030244066da84"
+  }
+ },
+ "sources": {
+  "split/demo/score_pool/lotus/ci_eval": "0160 pins.json + 0165 pins.json (identical)",
+  "a1_oof_md5, manifest_md5, blend_md5": "0160 pins.json (0150 r2 launch record / 0150_blend.json); blend md5 also 0165 comparator",
+  "emb_md5, expect_usable": "inputs_box/embed_0160.json (0160 server run, md5 d346c5f39bcf702af469d1df24e713f0)",
+  "fb0150": "0165 pins comparator == 0160 refgate fb0150_recomputed (inputs_box/refgate_0160.json) == inputs_box/score_0156.json",
+  "torch_version": "0160 embed_0160.json torch (server, CPU-only run)"
+ },
+ "lineage_0160": {
+  "embed_json_md5": "d346c5f39bcf702af469d1df24e713f0",
+  "refgate_json_md5": "eba600dc29e3fbc403d17f8ce0d1bbf0",
+  "ref_fit_json_md5": "54449ef842eec98ff15dd8ce55ef17c0",
+  "refgate_pass": true,
+  "re_embed_bit_identical_to_0150": true,
+  "embed_wall_s_measured_server": 988.6,
+  "emb_path_pattern": "$D160/work/emb/<F>/<enc>/seed<s>.npy",
+  "emb_shape": "[1051, 128, 128] float32 (split order; unusable nights = zero rows)"
+ },
+ "inputs_box_md5": {
+  "0150_blend.json": "0238896a4744041b0a5bae0f926be409",
+  "embed_0160.json": "d346c5f39bcf702af469d1df24e713f0",
+  "refgate_0160.json": "eba600dc29e3fbc403d17f8ce0d1bbf0",
+  "ref_fit_0160.json": "54449ef842eec98ff15dd8ce55ef17c0",
+  "score_0156.json": "40efe3fc279be79c3872ba8fb8d7ad9d"
+ },
+ "vendor_md5": {
+  "vendor/0160/core0160.py": "d2480c0734cc636c30a14985f6016341",
+  "vendor/0160/fb0160.py": "e234008195c87c0dbb24d87ae56981a7",
+  "vendor/0160/vendor/0150/cache_0150.py": "bf97afa6dc4becf4458d081c85575197",
+  "vendor/0160/vendor/0150/ci_eval.py": "6468699f321adbff3908b2301317e6f7",
+  "vendor/0160/vendor/0150/core0148.py": "86163993eba218befa2ad513c848a426",
+  "vendor/0160/vendor/0150/core0149.py": "f404c0e26549a15a9c0b65c5c27909f0",
+  "vendor/0160/vendor/0150/core0150.py": "27c413a22dad9c20e669620ba075c880",
+  "vendor/0160/vendor/0150/head0150.py": "48a6332a7df910a6e5778e5ed3eb760d",
+  "vendor/0160/vendor/0150/o1_0150.py": "aa3e5de4edf5d61e350361b868ab2f50",
+  "vendor/0160/vendor/0150/oofgate.py": "7f479f467d13d4796fc3b13b07ef4d71",
+  "vendor/0160/vendor/0150/run_0150.py": "0a4191e48bc0f4fc5237d8de5a1759c7",
+  "vendor/0160/vendor/0150/ssl0150.py": "ffcac02bdfc252e913f02258dc0517aa",
+  "vendor/0160/vendor/0150/synth_0150.py": "77ac7c1067312df5d9bfc96a6f1e2ed6",
+  "vendor/0160/vendor/0150/upvk8_0149.py": "76f9c85b2f98c06560e9f56a3a40ff5e",
+  "vendor/0160/vendor/0150/vendor/ADAPTER.md": "c1dcdef7a8a0aa8210140208ff1ebdde",
+  "vendor/0160/vendor/0150/vendor/SOURCE_PINS.json": "351628a70dafd692f80cffcf696283d6",
+  "vendor/0160/vendor/0150/vendor/_head.tsv": "3fb17d669128cd44ec6a29b94cea0bc3",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/.dockerignore": "6ba4e247e47a386cb7dc62cc5c168047",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/.gitattributes": "d3d04ac1b5897688b0d97abfd135aefa",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/.gitignore": "68adeab444d0a3299aa810bddf9f93c2",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/Dockerfile": "89bf0a1e425791287c62f1c416ae7f03",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/LICENSE": "f7ae02e204db09b01989b4b64ee3e8a2",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/README.md": "a670ecccce1d482b2336ff8c1eef8e0e",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/THIRD_PARTY_NOTICES.md": "103fd6d30d5137091bf5881f8cfcd57b",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/artifacts/encoder_assets/sleepfm/checkpoints/model_base/config.json": "fd91eb5ec338bca304abce68e2066de4",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/artifacts/external/sleepfm-clinical/LICENSE": "b13124c1cbc603d95b813a0c33448220",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/artifacts/external/sleepfm-clinical/README.md": "caa4ec63944f72961e0191449468e2dd",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/artifacts/external/sleepfm-clinical/sleepfm/models/__init__.py": "d41d8cd98f00b204e9800998ecf8427e",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/artifacts/external/sleepfm-clinical/sleepfm/models/models.py": "d3dc62a82452e48d31fc00f88866d700",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/channel_table.csv": "8880b8ec9700ebfe5be426ce27af815f",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/config/r8_v4_candidate_card.json": "f54556fe1326c1f89aa68b2170c4ef8a",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/create_labels.py": "0617599c8de2ebdf52c39942a45063f9",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/evaluate_model.py": "3090dfe40cccada2ec4e139d5dfe8159",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/helper_code.py": "fe9690df87d399f005d57ae0095d0d6f",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/lotus_team_helpers.py": "3d49ac5b5d62e29e7df6eddaa54d64ab",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/requirements.txt": "77a89562da8a1905489165e55121312e",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/run_model.py": "cf6d0ce9c9736d3f46aec349ebaa8474",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/scripts/extract_official_encoder_cache.py": "1f3b157516a0067a1e7aa6c271dbdc9b",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/scripts/p1_sleepfm_submission.py": "d280c190ffd6344632d8894235390d1c",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/scripts/r8_v4_contract.py": "bf78e511c824a457d37234bfce14533e",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/scripts/r8_v4_estimators.py": "d240e571fd544922f08cb113a3692899",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/scripts/r8_v4_lightgbm_bridge.py": "fec8a34693a2da9f2b2e259bb9701878",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/scripts/r8_v4_lightgbm_worker.py": "c2a591f9a5353e4957ea19e7e9be65dc",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/scripts/r8_v4_public.py": "18e06893ab64039fc82b262076abc5d6",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/scripts/r8_v4_submission.py": "9eae8b78d36364784ab1ab9d768e4ba4",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/scripts/r8_v4_tabular_reference.py": "a69d402acc89fd490ea9c1ea59d7c7bf",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/team_code.py": "d936558848802d0d9ffa3ffcfd9dcd7f",
+  "vendor/0160/vendor/0150/vendor/lotus_e3d1ad0/train_model.py": "7dddff17ca26e1e3fd18155dae500bca",
+  "vendor/0160/vendor/0150/vendor_0146v4/ALIGNMENT_RULE.rnd.md": "ab89acf6aca6a8976d30a6e4fac21733",
+  "vendor/0160/vendor/0150/vendor_0146v4/edf0146.py": "cb834a5c9678937a1ede047ebbfdd949",
+  "vendor/0160/vendor/0150/vendor_0146v4/extract_0146.py": "27d846c1f0291b5d566a6a9b744e00af",
+  "vendor/0160/vendor/0150/vendor_0146v4/oofgate.py": "7f479f467d13d4796fc3b13b07ef4d71",
+  "vendor/0165/rescore_0165.py": "6b5a0c17fdba03ac10f0c112417d8914",
+  "vendor/0165/vendor/ssm0150/ssm_core.py": "65c1a6441be58007f37df86c494be44a",
+  "vendor/0165/vendor/ssm0150/vendor/ci_eval.py": "6468699f321adbff3908b2301317e6f7",
+  "vendor/0165/vendor/ssm0150/vendor/lotus_metric.py": "92de55dcc4ece51e7b8b64e07dea44c1",
+  "vendor/0165/vendor/ssm0150/vendor/score_pool.py": "6776db45399664729c1dd06cf77b4568"
+ },
+ "vendor_sources": {
+  "vendor/0160/**": "byte copies of /workspace/rnd/exp/0160_fb_lc_r1 (core0160.py, fb0160.py, vendor/0150/** = 0160 MD5SUMS)",
+  "vendor/0165/**": "byte copies of /workspace/rnd/exp/0165_ci80_rescore_r1 (rescore_0165.py, vendor/ssm0150/** = 0165 MD5SUMS)"
+ },
+ "gate": {
+  "repro_tol": 1e-12,
+  "hard": "WIN iff dSSM>0 AND CI_low80>0 (10th pct); report CI90, CI95",
+  "n_boot": 2000,
+  "seed": 20261021
+ },
+ "cpu": {
+  "CUDA_VISIBLE_DEVICES_at_launch": "",
+  "threads_per_worker": 4,
+  "max_workers": 3,
+  "gpu_path": "per-step opt-out via --device cpu; default auto (see device_policy)"
+ },
+ "server_defaults": {
+  "root": "/media/user/d/HONGYI/0167_fb_p1p4_r1",
+  "tmp_root": "/media/user/d/HONGYI/tmp/0167_fb_p1p4_r1",
+  "python": "/home/user/Hongyi/lotus-r8a-handoff-prep/.venv-r8-sklearn161-compat/bin/python",
+  "d150": "/media/user/d/HONGYI/0150_ssl_siren_r2",
+  "d160": "/media/user/d/HONGYI/0160_fb_lc_r1",
+  "split": "/media/user/d/HONGYI/splits/main_loso_v1.json",
+  "demo": "/media/user/d/HONGYI/DATASET/cinc_small_training/demographics.csv",
+  "score_pool": "/media/user/d/HONGYI/matcha_loso/score_pool.py",
+  "lotus_metric": "/home/user/Hongyi/lotus-analyst26/scripts/lotus_metric.py",
+  "a1_oof": "/media/user/d/HONGYI/0148_lotus_v1/work/run_a1/preds/A1/oof_1051.npz"
+ },
+ "unknown_flagged": [
+  "whether $D160/work/emb still exists on the server (probe reports; fallback --reembed, CPU, md5-identical)",
+  "server free RAM / concurrent CPU load",
+  "free VRAM at launch (Head checks; with pid 1399442 resident auto falls back to CPU)",
+  "the CUDA code path is untested on the box (no GPU); CPU path fully selftested",
+  "full key list of the server A1 OOF / manifest / ckpt meta (all keys are DATE_RE-screened at run time, incl. camelCase split)"
+ ],
+ "device_policy": {
+  "authority": "Hongi 2026-10-30 12:58 (UTC+8) via Head: speed first, GPU where faster; no further OK needed",
+  "modes": [
+   "auto",
+   "cpu",
+   "cuda"
+  ],
+  "default": "auto",
+  "cpu_only_steps": [
+   "prep",
+   "refgate",
+   "score"
+  ],
+  "gpu_eligible_steps": [
+   "arms_phaseA",
+   "arms_phaseB",
+   "reembed (opt-in)"
+  ],
+  "query": "nvidia-smi --query-gpu=index,memory.free,memory.total --format=csv (read-only, before each GPU step)",
+  "rule": "cuda iff free_mb >= workers*(tensor_cap_mb+context_mb) + headroom_mb; auto else CPU (logged); cuda else rc 2",
+  "headroom_mb": 2048,
+  "vram_est_mb_per_worker": {
+   "arms_phaseA": {
+    "tensor_cap_mb": 1024,
+    "context_mb": 512,
+    "batch": "full batch, N <= 998 fit nights x 128 epochs x 128 dims fp64"
+   },
+   "arms_phaseB": {
+    "tensor_cap_mb": 1024,
+    "context_mb": 512,
+    "batch": "full batch, N <= 998 fit nights x 128 epochs x 128 dims fp64"
+   },
+   "reembed": {
+    "tensor_cap_mb": 1024,
+    "context_mb": 512,
+    "batch": "512 epochs x 4 ch x 1920 samples fp32 (ssl0150.embed)"
+   }
+  },
+  "need_mb_at_3_workers": 6656,
+  "cap": "ssl0150.device_guard -> torch.cuda.set_per_process_memory_fraction(tensor_cap_mb/total)",
+  "determinism": "init on CPU (manual_seed) then moved; deterministic algorithms; scores computed on CPU after model.cpu()",
+  "reembed_pooled_tol_max_abs": 0.001,
+  "other_processes": "never killed / signalled / reniced; pid 1399442 (~22 GB) untouched",
+  "estimate_kind": "analytic (box has no GPU); per-task max_memory_allocated logged"
+ }
+}

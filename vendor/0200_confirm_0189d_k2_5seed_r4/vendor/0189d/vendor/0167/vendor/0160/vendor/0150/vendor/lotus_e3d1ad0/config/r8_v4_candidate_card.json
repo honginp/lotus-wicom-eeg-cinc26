@@ -1,0 +1,47 @@
+{
+  "schema_version": "cinc2026-r8-v4-frozen-candidate-card-v1",
+  "primary": {
+    "identity": "R6B_INNER_SELECTED_CONVEX_FOUR",
+    "experts_in_order": [
+      "xgboost",
+      "pooled_sleepfm",
+      "lightgbm",
+      "extratrees"
+    ],
+    "seeds": [56, 57, 58],
+    "weight_policy": "full-supplied-data three-site LOSO OOF; official age-AUROC gap=2; nonnegative 0.1 simplex; pooled then minimum-site then fewest-nonzero then ascending-lexicographic tie break"
+  },
+  "fallback": {
+    "identity": "EQUAL_FOUR_RAW_PROBABILITY_ENSEMBLE",
+    "experts_in_order": [
+      "xgboost",
+      "pooled_sleepfm",
+      "lightgbm",
+      "extratrees"
+    ],
+    "seeds": [56, 57, 58],
+    "weights": [0.25, 0.25, 0.25, 0.25]
+  },
+  "tree_policy": {
+    "lightgbm": {
+      "I0002": "V1_native_nan__LGB01_leaves15_spw2",
+      "I0006": "V0_zero__LGB02_leaves31_spw2",
+      "S0001": "V1_native_nan__LGB01_leaves15_spw2"
+    },
+    "extratrees": {
+      "I0002": "V3_native_nan_flags__ET02_half_leaf10",
+      "I0006": "V3_native_nan_flags__ET01_sqrt_leaf5",
+      "S0001": "V0_zero__ET01_sqrt_leaf5"
+    }
+  },
+  "full_data_tree_policy": "mean_of_three_fixed_outer-site-selected-policy-member raw probabilities per algorithm and seed",
+  "threshold": 0.5,
+  "tabular_source_width": 186,
+  "sleepfm_source_width": 1536,
+  "sleepfm_windows_per_record": 89,
+  "training_record_contract": 1103,
+  "candidate_search_permitted": false,
+  "hidden_feedback_permitted": false,
+  "challenge_trained_artifact_in_build_context_permitted": false,
+  "precomputed_challenge_embedding_in_build_context_permitted": false
+}

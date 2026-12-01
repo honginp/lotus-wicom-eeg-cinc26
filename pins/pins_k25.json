@@ -1,0 +1,256 @@
+{
+  "schema": "0200-confirm-0189d-k2-5seed-ext-pins-v4",
+  "exp": "0200_confirm_0189d_k2_5seed_r4",
+  "status": "BUILD_ONLY; LAUNCH_AUTHORIZED=false; resume existing ROOT A (72/72 pretrain done, embed not started); Head review then limited probe then new named unit; do not restart failed r3 or r2 units; RnD does not launch",
+  "owner_go_reported_by_head": {
+    "when_asia_shanghai": "2026-11-27T12:46:00+08:00",
+    "via": "Radar 2, as reported by Head",
+    "independently_witnessed_here": false,
+    "scope": "raise official K2 from 3-seed to 5-seed by adding seeds 59 and 60 only"
+  },
+  "scientific_recipe_unchanged": {
+    "DESIGN_md5": "08045d0340928412ec62a0071201ba3b",
+    "pins_design_md5": "a7424aedf6ac8d986741d29f51746ecf",
+    "pins_json_md5": "bb97c7040acd026e4cce91210810ee1a",
+    "parent_0200_r2_seal": "0b7fac5f9fc2e953cab4d3e33af8b8d6",
+    "parent_0189d_seal": "34c69eb925237a3f701b795643570bf7",
+    "K1": "B1 swad26_50 x L2",
+    "B3SWADxL3": "B2 swad26_50 x L3",
+    "K2": "after ensemble, 1/2*imp(K1)+1/2*imp(B3SWADxL3) (Q4 locked)",
+    "head_seed": "equals encoder seed",
+    "loso_folds": [
+      "I0006",
+      "I0002",
+      "S0001"
+    ],
+    "auroc_age": "gap=2 impute_half",
+    "lotus_metric_md5": "92de55dcc4ece51e7b8b64e07dea44c1",
+    "world_0189d_md5": "ab75609f77ab54be9237318cbd02dc56",
+    "world_official_path": "/media/user/d/HONGYI/0189d_swad_3seed_r1/work/world_0189d.npz",
+    "swad": {
+      "epochs": [
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50
+      ],
+      "tag": "swad26_50",
+      "print": "fixed 26-50",
+      "stride": 2
+    },
+    "ids_md5_official": "a0330d55cf1de8a84dbb16cafc36e698",
+    "md5_text": "official core0189d.md5_text: join with newline, no trailing newline"
+  },
+  "do_not_edit_or_overwrite": [
+    "/media/user/d/HONGYI/0189d_swad_3seed_r1",
+    "/media/user/d/HONGYI/0200_confirm_0189d_r1_r2",
+    "/media/user/d/HONGYI/tmp/0200_confirm_0189d_r1/pins_run.json",
+    "/media/user/d/HONGYI/tmp/0219_realstorage_20261121a",
+    "/workspace/rnd/exp/_head_checks/OFFICIAL_0219_VS_702_LOCKED_CHEAP_S56_20261126_HEAD",
+    "/workspace/rnd/exp/_head_checks/OFFICIAL_0219_VS_702_LOCKED_CHEAP_S56_20261126_HEAD/STEP3_ALIGN_RETRY_20261127",
+    "/workspace/rnd/exp/_head_checks/OFFICIAL_0219_VS_702_LOCKED_CHEAP_S56_20261126_HEAD/STEP_CTRLPOOL_VS_702_RESIDUAL_20261127"
+  ],
+  "pins_run_0200_r1_md5_do_not_overwrite": "ca2f70a4fa7e2a4f20b190dfb8f8b228",
+  "proposed_roots": {
+    "pretrain_embed_0189d_s59s60": "/media/user/d/HONGYI/0189d_swad_s59s60_r1",
+    "score_0200_k2_5seed": "/media/user/d/HONGYI/0200_confirm_0189d_k2_5seed_r2",
+    "tmpr": "/media/user/d/HONGYI/tmp/0200_confirm_0189d_k2_5seed_r2",
+    "write_once": true,
+    "must_not_preexist": true
+  },
+  "readonly_inputs": {
+    "D_0189d_3seed": "/media/user/d/HONGYI/0189d_swad_3seed_r1",
+    "R_0200_r2": "/media/user/d/HONGYI/0200_confirm_0189d_r1_r2",
+    "reuse_fits_seeds": [
+      56,
+      57,
+      58
+    ],
+    "reuse_cells": [
+      "K1",
+      "B3SWADxL3"
+    ],
+    "do_not_rerun_unless_missing_and_must_be_identical": true,
+    "missing_reuse_is_rc5": true,
+    "D150_official": "/media/user/d/HONGYI/0150_ssl_siren_r2",
+    "D150_role": "0150 manifest + nights; world and F-B stay on the locked 3-seed ROOT",
+    "POOL_0200": "/media/user/d/HONGYI/matcha_loso/score_pool.py",
+    "nights_dir": "/media/user/d/HONGYI/0150_ssl_siren_r2/work/cache/nights"
+  },
+  "job_grid": {
+    "pretrain": "B1 and B2 x folds I0006/I0002/S0001 x 6 enc x seeds 59/60 = 72 GPU jobs",
+    "embed": "same 72 runs, tags final + swad26_50 (scoring uses swad26_50 only) = 144 npy; CPU",
+    "fit": "K1 L2 and B3SWADxL3 L3 x 3 folds x 6 enc x seeds 59/60 = 72 CPU fits",
+    "not_in_grid": "seeds 56/57/58 pretrain/fit, FINALxL2, other board arms, 0219 seed 58, K2+702 ensemble, 220++"
+  },
+  "seeds_all": [
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "seeds_new": [
+    59,
+    60
+  ],
+  "encoders": [
+    "weak_a0.1",
+    "weak_a0.3",
+    "weak_a1.0",
+    "strong_a0.1",
+    "strong_a0.3",
+    "strong_a1.0"
+  ],
+  "folds": [
+    "I0006",
+    "I0002",
+    "S0001"
+  ],
+  "env": {
+    "heads": "CPU only, CUDA_VISIBLE_DEVICES=\"\", ionice -c3 nice -n19, <=2 workers x 4 threads",
+    "gpu": "pretrain 59/60 only",
+    "memory_max_bytes": 25769803776,
+    "memory_swap_max": 0,
+    "kernel_memory_headroom_mib_gate": 64,
+    "do_not_raise_memory_max": true,
+    "do_not_lower_64mib_gate": true,
+    "py": "/home/user/Hongyi/lotus-r8a-handoff-prep/.venv-r8-sklearn161-compat/bin/python"
+  },
+  "official_outputs": {
+    "per_seed_vectors": "K2, K1, B3 for seeds 56-60",
+    "per_seed_metrics": "I0002, I0006, S0001, SSM, poin",
+    "K2_per_seed": "analog Q4 on one seed: 6-encoder ensemble for K1_s and B3_s, then K2_s=1/2*imp(K1_s)+1/2*imp(B3_s)",
+    "official_5seed_median": "median of the five per-seed SSM values (same construction as 702 pin)",
+    "site_medians_labeled_as_site_medians": true,
+    "official_SSM_is_not_half_of_two_site_medians": true,
+    "official_poin": "1/2 * official_SSM + official_S0001 (S0001 is the median of five per-seed S0001)",
+    "mean5_exploratory": "night-pool (nanmean of 5 per-night series) then AUROC once per site, plus SSM; not the official 5-seed number"
+  },
+  "comparison_702_5seed_pole_only": {
+    "do_not_use_702_s56_as_main_table_opponent": true,
+    "median_SSM": 0.7899319642968604,
+    "median_S0001": 0.5710297073933438,
+    "poin": 0.9659956895417741,
+    "mean5_SSM": 0.7945509019412023,
+    "mean5_site_scores": "compute from official 702 s56-s60 night vectors if all five are present; otherwise leave UNSET, never invent",
+    "CI_5seed_vs_702_5seed": "only under official paired within-site bootstrap n_boot=2000 seed=20261021 impute_half CI80/CI90 on night-level mean5 series when all five official 702 vectors are present; do not invent a CI for the median-of-five-SSMs contrast"
+  },
+  "optimistic_0200_naming_caveat_remains": true,
+  "out_of_scope": [
+    "K2+702 ensemble",
+    "220++",
+    "raise other board arms",
+    "official 0219 seed 58"
+  ],
+  "gpu_h_estimate_from_0189d_P2_observed_serial": {
+    "source": "/workspace/rnd/exp/_head_checks/0189d_pending_head_r1/timings.txt",
+    "B1_one_seed_18jobs_h": 1.07,
+    "B2_one_seed_18jobs_h": 5.31,
+    "B1_s59_s60_h": 2.14,
+    "B2_s59_s60_h": 10.62,
+    "pretrain_serial_gpu_h": 12.76,
+    "concurrent_wall_unobserved": true,
+    "embed_cpu_144_files_x_34s_1worker_h": 1.36,
+    "fit_72_cpu_min": "6-18 at 1 worker, 3-9 at 2x4",
+    "score_min": "5-15"
+  },
+  "702_vector_paths_official": {
+    "s56": "/media/user/d/HONGYI/0211_ensp_3seed_r1/work/score/ENSP_B1_s56.npz",
+    "s57": "/media/user/d/HONGYI/0211_ensp_3seed_r1/work/score/ENSP_B1_s57.npz",
+    "s58": "/media/user/d/HONGYI/0211_ensp_3seed_r1/work/score/ENSP_B1_s58.npz",
+    "s59_json": "/media/user/d/HONGYI/0211_ensp_b1_5seed_r1/results/score_B1_s59.json",
+    "s60_json": "/media/user/d/HONGYI/0211_ensp_b1_5seed_r1/results/score_B1_s60.json",
+    "s59_npz_expected": "/media/user/d/HONGYI/0211_ensp_b1_5seed_r1/work/score/ENSP_B1_s59.npz",
+    "s60_npz_expected": "/media/user/d/HONGYI/0211_ensp_b1_5seed_r1/work/score/ENSP_B1_s60.npz"
+  },
+  "702_s56_s58_box_copy_md5": {
+    "ENSP_B1_s56.npz": "612bf5607bc667eadf928d8a2fa08ff8",
+    "ENSP_B1_s57.npz": "a92bd7d39529186bfb34e1f4796f69e9",
+    "ENSP_B1_s58.npz": "8aa120075ac2a0494a4ec7671b6ca134",
+    "note": "box copies under 0211_ensp_b1_5seed_r1/pins/scores and _head_checks/0211_results_r1; not a substitute for server official files at pin time"
+  },
+  "training_authorized": false,
+  "do_not_launch_from_rnd": true,
+  "parent_refused_r1": {
+    "package": "/workspace/rnd/exp/0200_confirm_0189d_k2_5seed_r1",
+    "MD5SUMS": "e435b2ccbc3affd3a5b779e4f85fde18",
+    "verdict": "REFUSE",
+    "review_memo": "/workspace/rnd/exp/_head_checks/REVIEW_K25_5SEED_R1_20261127_HEAD/REVIEW.md",
+    "review_md5": "ec986a00b886cc7e29e657a7c11f5a89",
+    "review_sha256": "08311fb315dde162848b4ee5c62368425b8fbb725118439184ae6c1e1cca6c5b",
+    "do_not_edit": true,
+    "do_not_probe_as_clearance": true,
+    "do_not_launch": true
+  },
+  "write_pin": {
+    "SHIM_out_root": "new ROOT A",
+    "ROOT_0189D_for_writes": "new ROOT A only",
+    "vendored_c_P_must_not_resolve_to": "/media/user/d/HONGYI/0189d_swad_3seed_r1"
+  },
+  "parent_k25_r2": {
+    "path": "/workspace/rnd/exp/0200_confirm_0189d_k2_5seed_r2",
+    "MD5SUMS": "9d4e83ed0171af003743bb381e096880",
+    "do_not_edit": true
+  },
+  "owner_go_r3_reported_by_head": {
+    "when_asia_shanghai": "2026-11-27T19:28:00+08:00",
+    "via": "Radar 2, confirmed in Head DM, as reported by Head",
+    "independently_witnessed_here": false,
+    "scope": "sealed-package correction only; not a new scientific design; resume ROOT A and fix pool cache (traj, fold, seed)"
+  },
+  "r3_fixes": {
+    "pool_cache_key": "(traj, fold, seed); sslw0189d.build_pools returns StagePool only when traj==B2",
+    "r2_bug": "r2 cached pools[(fold, seed)], so after 36 B1 jobs the first B2 job (B2 I0006 weak_a0.1 seed 59) reused a B1 Pool and ssl0189b refused: REFUSED: B2/B3 pretrain requires StagePool",
+    "resume_root_a": "/media/user/d/HONGYI/0189d_swad_s59s60_r1",
+    "resume_state_reported_by_head": "36/36 B1 JSON done, 864 B1 ckpts, 0 B2 JSON/ckpt, embed_k25.json absent, empty work/ckpt/B2/I0006/weak_a0.1/seed59 left as-is",
+    "skip_existing_json": true,
+    "do_not_rewrite_b1": true,
+    "do_not_recreate_root_a": true,
+    "do_not_auto_start_phase_b": true
+  },
+  "parent_k25_r3": {
+    "path": "/workspace/rnd/exp/0200_confirm_0189d_k2_5seed_r3",
+    "MD5SUMS": "211cff7ed19a9dd2114bb534453c090c",
+    "do_not_edit": true
+  },
+  "r3_official_phase_a_failure": {
+    "unit": "k25-phase-a-r3-20261127",
+    "stop_asia_shanghai": "2026-11-28T07:33:18+08:00",
+    "ExecMainStatus": 6,
+    "not_oom": true,
+    "MemoryMax": 25769803776,
+    "MemorySwapMax": 0,
+    "fail_memo": "/workspace/rnd/exp/_head_checks/FAIL_K25_PHASEA_R3_20261128_HEAD/FAIL.md",
+    "fail_memo_md5": "bc4cc6c1767ba5a479e1e0ad2c6c1ec9",
+    "refuse": "heads are CPU only: CUDA_VISIBLE_DEVICES must be \"\" (got '0')",
+    "do_not_restart_units": [
+      "k25-phase-a-r3-20261127",
+      "k25-phase-a-20261127"
+    ]
+  },
+  "r4_fixes": {
+    "bug": "official GPU Phase A ran pretrain then embed in one process with CUDA_VISIBLE_DEVICES still set to the GPU index; cmd_embed check_cpu_env refused rc 6",
+    "after_pretrain_rc0": "run official embed with CUDA_VISIBLE_DEVICES exactly empty (LAUNCH.sh py_cpu embed; run_k25.py phase-a also isolates embed in a new process)",
+    "check_cpu_env_step": "shared helper names the CPU step (embed vs heads)",
+    "resume_root_a": "/media/user/d/HONGYI/0189d_swad_s59s60_r1",
+    "resume_state_verified_by_head": "72/72 pretrain JSON status=done window_snapshots=13 (36 B1 skipped + 36 new B2); 72/72 final.pt; 13 SWAD snaps each; work/emb absent, 0 npy, embed_k25.json absent",
+    "skip_existing_json": true,
+    "do_not_rewrite_b1_or_b2": true,
+    "do_not_recreate_root_a": true,
+    "do_not_auto_start_phase_b": true,
+    "selftest": "t_gpu_pretrain_then_cpu_embed",
+    "MemoryMax": 25769803776,
+    "MemorySwapMax": 0,
+    "KERNEL_HEADROOM_MIB": 64
+  }
+}

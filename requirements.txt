@@ -1,0 +1,12 @@
+# Python dependencies for the Lotus Sleep Analysts PhysioNet Challenge 2026 entry.
+# Base packages follow the official python-example-2026 requirements, plus the
+# torch / scikit-learn stack used to retrain the locked encoder and head recipe
+# (Python 3.10, torch 2.0.1, scikit-learn 1.6.1).
+edfio==0.4.10
+joblib==1.4.2
+numpy==1.25.2
+pandas==2.2.2
+scikit-learn==1.6.1
+scipy==1.13.1
+tqdm==4.67.1
+torch==2.0.1

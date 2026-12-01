@@ -1,0 +1,88 @@
+# Git hygiene for the CinC/PhysioNet Challenge submission repository.
+# Keep the main branch focused on files required to build and run prediction code.
+
+# Raw/private Challenge data and local dataset mirrors.
+training_data/
+holdout_data/
+data/
+datasets/
+CinC_official_small/
+*.edf
+*.EDF
+!tests/fixtures/mini_train/physiological_data/S0001/S0001_SYN001_ses-1.edf
+!tests/fixtures/mini_train/physiological_data/I0006/I0006_SYN001_ses-1.edf
+!tests/fixtures/mini_train/physiological_data/S0001/S0001_SYN002_ses-1.edf
+*.hdf5
+*.h5
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# Trained models, feature caches, predictions, and run outputs.
+model/
+models/
+saved_models/
+checkpoints/
+holdout_outputs/
+test_outputs/
+outputs/
+cache/
+predictions/
+submissions/
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.xgb
+*.ubj
+
+# Python/runtime noise.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environments, credentials, and machine-specific config.
+.env
+.env.*
+.venv/
+.venv*/
+venv/
+*.local.*
+kaggle.json
+
+# Agent, Syncthing, and local orchestration state.
+.agents/
+.codex/
+.stfolder/
+.stignore
+syncthing-probe.txt
+*.sync-conflict-*
+.sync-backups/
+.sync-review/
+
+# Development-only docs, reports, and generated artifacts are not Challenge submission files.
+docs/
+reports/
+artifacts/
+worker_reports/
+
+# Logs, temporary files, and editor/OS noise.
+*.log
+*.tmp
+*.temp
+*.part
+*.bak
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

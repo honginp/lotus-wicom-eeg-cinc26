@@ -1,0 +1,18 @@
+# Keep official entry-point files and vendor/ training source in the image.
+# Do not copy git metadata, caches, smoke fixtures, or local outputs.
+.git
+.gitignore
+__pycache__
+*.pyc
+*.pyo
+.venv
+venv
+outputs
+model
+holdout_outputs
+holdout_data
+training_data
+tests/fixtures
+tests/fixtures/**/cache
+*.egg-info
+.pytest_cache

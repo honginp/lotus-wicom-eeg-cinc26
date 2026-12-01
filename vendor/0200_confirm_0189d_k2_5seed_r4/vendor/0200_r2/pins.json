@@ -1,0 +1,167 @@
+{
+"b3_swad_availability": {
+"0189d_arm": "A3",
+"0189d_fits_L3": false,
+"0200_fits_L3": true,
+"K2_computable": true,
+"blocker": false,
+"embeddings_all_3_seeds": true,
+"path_pattern": "D:work/emb/B2/{F}/{enc}/seed{s}_swad26_50.npy"
+},
+"design_md5": "08045d0340928412ec62a0071201ba3b",
+"encoders": [
+"weak_a0.1",
+"weak_a0.3",
+"weak_a1.0",
+"strong_a0.1",
+"strong_a0.3",
+"strong_a1.0"
+],
+"ensemble": {
+"fn": "core0150.branch_rank",
+"members_per_cell_fold": 18,
+"order": "mean over 6 enc then over seeds (nanmean)",
+"source": "0189d score0189d.ensemble",
+"type": "inductive rank average"
+},
+"ensp_availability": {
+"ckpts_exist": true,
+"default": "N/A",
+"from_0189d_outputs": false,
+"reason": "no per-snapshot embeddings"
+},
+"env": {
+"cuda_visible_devices": "",
+"ionice": "-c3",
+"max_workers": 2,
+"nice": 19,
+"numpy": "1.25.2",
+"python": "3.10.12",
+"threads_per_worker": 4,
+"venv": "/home/user/Hongyi/lotus-r8a-handoff-prep/.venv-r8-sklearn161-compat"
+},
+"exp": "0200_confirm_0189d_r1",
+"folds": [
+"I0006",
+"I0002",
+"S0001"
+],
+"gate": {
+"boot_seed": 20261021,
+"choose_K2_vs_K1": "K2 iff delta_ssm(K2-K1) >= -0.01 AND ci_low80(delta_S0001(K2-K1)) > 0; else K1",
+"ci_levels": [
+80,
+90
+],
+"delta_K2_minus_K1": "paired contrast of the two seed-ensemble series (same draws)",
+"delta_vs_FB": "paired contrast of seed-ensemble series vs F-B REF",
+"impute_half": true,
+"n_boot": 2000,
+"no_ci95": true,
+"no_noninferiority": true,
+"verdict_reference": "WIN iff delta>0 and lo80>0 else KILL",
+"verdict_softgate": "HOLD iff c1>0 OR c3>0; c1=lo80+0.5*hi80; c3=lo80+dS0001; label 'rule as relayed by Head'"
+},
+"heads": {
+"L2": "0189e fit_l2_eoa / vendored head0189b L2 (final weights)",
+"L3": "vendored head0189b.fit_ladder(..., 'L34')['L3']",
+"constants": {
+"EPOCHS": 200,
+"GATE_L": 8,
+"LR": 0.01,
+"M_MIN": 5,
+"P4_ALPHA": 5.0,
+"P4_TAU": 0.1,
+"WD": 0.001
+},
+"device": "cpu",
+"fit_mask": "usable & (site != F)",
+"head_seed": "equals encoder seed s (0189d / 0150 convention); Q1 default"
+},
+"holdout_split": {
+"fn": "ssl0150.split_holdout(use, F, seed)",
+"note": "already baked into 0189d embeddings; 0200 does not re-split",
+"rng": "default_rng([seed, 150, sum(map(ord, F))])",
+"source": "0189d DESIGN \u00a72 / IMPL_NOTES / run_0150.py:277"
+},
+"open_questions_defaults": {
+"Q1": "head seed = encoder seed",
+"Q2": "ENSP N/A / skip",
+"Q3": "G_repro = re-ensemble from 0189d fits",
+"Q4": "K2 fuse after seed-ensemble",
+"Q5": "2 workers x 4 threads",
+"Q6": "also report vs 0189d A1 descriptive",
+"Q7": "F-B/world from 0189d ROOT",
+"Q8": "no extra FINAL/B2 L3 cells",
+"Q9": "PhysioNet estimate = 13+13; also print 1x enc size"
+},
+"physionet_estimate": {
+"assumptions": "pins_A1 embed_s_per_file=34; ssl0150 188048 params; no AMP",
+"enc_mb_f32": 0.752,
+"enc_params": 188048,
+"head_budget_kb_f32": 5,
+"n_enc_heads": 13,
+"sec_per_night_cpu_omp4": 0.421,
+"total_mb_f32": 9.84
+},
+"pins_design_md5": "a7424aedf6ac8d986741d29f51746ecf",
+"pre_reg_timestamp_utc8": "2026-11-05 12:50:25 +0800",
+"ref_fb": {
+"I0002": 0.8108108108108109,
+"I0006": 0.7413394919168591,
+"S0001": 0.5297073933437569,
+"fb_nan_count": 6,
+"name": "0150 rB__fb 3-seed",
+"source": "0189d pins.json ref / 0199 pins ref_fb",
+"ssm": 0.776075151363835
+},
+"root_0200": "/media/user/d/HONGYI/0200_confirm_0189d_r1",
+"roots": {
+"D": "/media/user/d/HONGYI/0189d_swad_3seed_r1"
+},
+"seed": 56,
+"seeds": [
+56,
+57,
+58
+],
+"server_metric_paths": {
+"lotus_metric": "/home/user/Hongyi/lotus-analyst26/scripts/lotus_metric.py",
+"score_pool": "/media/user/d/HONGYI/matcha_loso/score_pool.py"
+},
+"status": "LOCKED r1 package pins (DESIGN 08045d03, pins_design a7424aed); Q1-Q9 defaults",
+"swad": {
+"epochs": [
+26,
+28,
+30,
+32,
+34,
+36,
+38,
+40,
+42,
+44,
+46,
+48,
+50
+],
+"n_snapshots": 13,
+"per_fold_pick": false,
+"print": "fixed 26-50",
+"source": "0189d pins.json swad / core0189d.SWAD_EPOCHS",
+"stride": 2,
+"t0": 26,
+"tag": "swad26_50",
+"tend": 50,
+"weights": "uniform"
+},
+"tmp_root_0200": "/media/user/d/HONGYI/tmp/0200_confirm_0189d_r1",
+"vendor_md5": {
+"0167/vendor/0165/rescore_0165.py": "6b5a0c17fdba03ac10f0c112417d8914",
+"0167/vendor/0165/vendor/ssm0150/ssm_core.py": "65c1a6441be58007f37df86c494be44a",
+"0167/vendor/0165/vendor/ssm0150/vendor/ci_eval.py": "6468699f321adbff3908b2301317e6f7",
+"0167/vendor/0165/vendor/ssm0150/vendor/lotus_metric.py": "92de55dcc4ece51e7b8b64e07dea44c1",
+"0167/vendor/0165/vendor/ssm0150/vendor/score_pool.py": "6776db45399664729c1dd06cf77b4568"
+}
+}
