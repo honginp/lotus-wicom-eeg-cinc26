@@ -1,0 +1,34 @@
+{
+  "schema": "wicom-training-config-v1",
+  "default_seeds": [56],
+  "candidate_seed_sets": {
+    "1": [56],
+    "3": [56, 57, 58],
+    "5": [56, 57, 58, 59, 60]
+  },
+  "override_seeds_env": "WICOM_SEEDS",
+  "inference_mode": "wicom_fusion",
+  "pretrain_epochs": 50,
+  "snapshot_averaging_epochs": [26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46, 48, 50],
+  "encoder_variants": [
+    "weak_a0.1",
+    "weak_a0.3",
+    "weak_a1.0",
+    "strong_a0.1",
+    "strong_a0.3",
+    "strong_a1.0"
+  ],
+  "mil_hyperparameters": {
+    "min_stage_epochs": 5,
+    "gate_rank": 8,
+    "shrinkage_lambda": 50.0,
+    "dirichlet_alpha": 5.0,
+    "age_caliper_years": 2.0,
+    "margin_square_m": 1.0,
+    "epochs": 200,
+    "learning_rate": 0.01,
+    "weight_decay": 0.001
+  },
+  "binary_cutoff": 0.50,
+  "missing_eeg_imputation": 0.50
+}

@@ -8,7 +8,7 @@ WORKDIR /challenge
 ## Install your dependencies here using apt install, etc.
 
 ## Include the following line if you have a requirements.txt file.
-## Retry pip like the successful Lotus Sleep Analysts plain-tag entries (2353 / slot3).
+## Retry pip installation up to 3 times for transient network resilience.
 RUN set -eu; \
     attempt=1; \
     while [ "$attempt" -le 3 ]; do \

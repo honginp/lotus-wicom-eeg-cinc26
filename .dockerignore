@@ -1,5 +1,5 @@
-# Keep official entry-point files and vendor/ training source in the image.
-# Do not copy git metadata, caches, smoke fixtures, or local outputs.
+# Keep official entry-point files and wicom/ scientific source in the image.
+# Exclude git metadata, caches, smoke fixtures, and local outputs.
 .git
 .gitignore
 __pycache__

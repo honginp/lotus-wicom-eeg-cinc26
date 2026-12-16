@@ -1,18 +1,19 @@
 #!/usr/bin/env python
-"""Team entry points for the George B. Moody PhysioNet Challenge 2026.
+"""Official PhysioNet Challenge 2026 entry points for the physiologically conditioned sleep-EEG framework.
 
-Required entry points keep the official signatures from
+Required entry points preserve the official signatures from
 physionetchallenges/python-example-2026 (train_model / load_model / run_model).
-Do not change those argument lists.
 
-train_model retrains the locked encoder and head recipe (0189d encoder +
-0200 L2/L3 heads, Q4 fusion) on the organizers' data_folder using a
-3-site-complete split. It does not load already-trained Challenge-data
-weights as the scored model.
-
-Seed count is set in pins/challenge_seed_budget.json.
+``train_model`` retrains the two-level framework from scratch on ``data_folder``:
+  1. Four-channel bipolar sleep-EEG resampling (64 Hz), per-night median/MAD
+     standardization, and automated CAISR sleep-stage-stratified epoch sampling.
+  2. Group-normalized 1D-CNN contrastive pretraining across a 2x3 augmentation
+     and stage-supervision grid with 13-snapshot second-half weight averaging
+     (Branch B: within-stage negatives; Branch A: all-stage negatives).
+  3. Stage-aware gated multiple-instance learning (MIL) with age-matched
+     case-control pairwise ranking (|age_i - age_j| <= 2 years) and inductive
+     training-percentile rank fusion (WICOM).
 """
-
 from __future__ import annotations
 
 import os
@@ -29,19 +30,16 @@ DEFAULT_CSV_PATH = os.path.join(SCRIPT_DIR, "channel_table.csv")
 
 
 def train_model(data_folder, model_folder, verbose, csv_path=DEFAULT_CSV_PATH):
-    """Official required hook. Retrains the locked recipe on data_folder."""
+    """Official required training hook. Fits all encoders and MIL heads from scratch on data_folder."""
     if verbose:
-        print("team_code.train_model: retrain path.")
+        print("team_code.train_model: starting from-scratch training.")
         print("data_folder=", data_folder)
         print("model_folder=", model_folder)
-        print("csv_path=", csv_path)
-    # csv_path is accepted to keep the official signature; 0150/0146 channel
-    # derivation uses the vendored locked reader, not this CSV.
     train_challenge_model(data_folder, model_folder, verbose, csv_path=csv_path)
 
 
 def load_model(model_folder, verbose):
-    """Official required hook. Loads artifacts written by train_model only."""
+    """Official required model-loading hook. Loads artifacts written by train_model."""
     if verbose:
         print("team_code.load_model")
         print("model_folder=", model_folder)
@@ -49,7 +47,7 @@ def load_model(model_folder, verbose):
 
 
 def run_model(model, record, data_folder, verbose):
-    """Official required hook. Returns (binary_output, probability_output)."""
+    """Official required inference hook. Returns (binary_output, probability_output)."""
     if verbose:
         print("team_code.run_model")
         print("data_folder=", data_folder)

@@ -1,5 +1,0 @@
-{
- "_howto": "copy to $TMPR/pins_run.json (or PINS_RUN_0189D) on the server; check every value against the server, replace any PENDING_HEAD; preflight refuses (rc 7) while any value is PENDING_HEAD and checks torch_version_0150 == running torch",
- "torch_version_0150": "2.0.1+cu117",
- "_source_torch_version_0150": "exp/0150_ssl_siren/LAUNCH_0150.md:11 (r8-compat python, torch 2.0.1+cu117 via encoder-sleepfm .pth)"
-}
